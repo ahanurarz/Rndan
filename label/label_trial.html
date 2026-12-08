@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page{size:A4;margin:8mm}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#0b2540}
+.grid{display:grid;grid-template-columns:95mm 95mm;grid-auto-rows:67mm;gap:3mm 4mm}
+.lb{border:1.4pt solid #0A5A99;border-radius:2.5mm;overflow:hidden;display:flex;flex-direction:column;font-size:7.5pt}
+.hd{background:#0A5A99;color:#fff;display:flex;align-items:center;gap:2.5mm;padding:1.6mm 2.5mm;height:14mm}
+.hd img{height:10.5mm}
+.ttl{flex:1;line-height:1.15}.ttl b{display:block;font-size:9pt;letter-spacing:.3pt}.ttl span{font-size:6.6pt;opacity:.9}
+.code{background:#fff;color:#0A5A99;font-weight:900;font-size:19pt;min-width:15mm;height:10.5mm;border-radius:1.5mm;display:flex;align-items:center;justify-content:center;padding:0 1.5mm}
+.bd{padding:1.6mm 2.5mm 1.4mm;display:flex;flex-direction:column;flex:1}
+.cara{background:#E8F1FA;border-left:1.2mm solid #0A5A99;padding:.9mm 1.6mm;margin-bottom:1.1mm;font-size:7.1pt;line-height:1.25}
+.cara b{color:#0A5A99}
+.r{display:flex;gap:2mm;margin-bottom:1.05mm;align-items:flex-end}
+.f{flex:1;display:flex;align-items:flex-end;gap:1mm;white-space:nowrap}
+.f i{font-style:normal;font-weight:bold;color:#0A5A99}
+.f u{flex:1;border-bottom:.7pt solid #0b2540;height:3.5mm;text-decoration:none}
+.f em{font-style:normal;font-size:6.6pt}
+.tg{border:1pt solid #0A5A99;border-radius:1mm;padding:.6mm 1.4mm;margin-bottom:1.05mm}
+.ft{margin-top:auto;background:#0A5A99;color:#fff;font-size:6.3pt;padding:.9mm 2.5mm;text-align:center}
+.ck span:before{content:"";display:inline-block;width:2.5mm;height:2.5mm;border:.8pt solid #0A5A99;margin-right:.7mm;vertical-align:-.4mm}
+.ck span.on:before{background:#0A5A99}
+.ck{display:flex;gap:2.2mm;margin-bottom:1.05mm}
+</style></head><body><div class="grid" id="g"></div>
+<script>
+const S=[
+ {k:"K",c:"Kontrol: cara sekarang (Rumpro). Marinasi kering, lalu rendam susu cair 12 jam.",g:"Bumbu 29 g kering + 6 g di susu • CP 7 g • BP segar 7 g • UHT 265 mL • Cuka 2 g",t:"15–16 jam",s:"c"},
+ {k:"M1",c:"Ayam BEKU langsung direndam susu berbumbu dingin. Cair + marinasi sekaligus.",g:"Bumbu 35 g • CP 7 g • BP segar 7 g (halus) • UHT dingin 265 mL • Cuka 2 g",t:"10 jam (incl. cair)",s:"c"},
+ {k:"M2",c:"Ayam sudah CAIR, campur susu bubuk + bumbu + cuka. Tanpa air. Aduk 2–3 menit.",g:"Bumbu 35 g • CP 7 g • BP bubuk 2,5 g • Susu bubuk 35 g • Cuka 2 g",t:"3 jam setelah cair",s:"c"},
+ {k:"M3",c:"Sama seperti M2 + air dingin. Aduk sampai jadi pasta rata.",g:"Bumbu 35 g • CP 7 g • BP bubuk 2,5 g • Susu bubuk 35 g • Cuka 2 g • Air 33 g",t:"2 jam setelah cair",s:"c"},
+ {k:"M4",c:"Simulasi supplier: rendam resep M1 12 jam, kemas, BEKUKAN ≥24 jam. Cairkan di chiller, langsung dusting.",g:"Bumbu 35 g • CP 7 g • BP segar 7 g • UHT 265 mL • Cuka 2 g",t:"12 jam + beku ≥24 jam",s:"f"},
+ {k:"",c:"",g:"",t:"",s:""},{k:"",c:"",g:"",t:"",s:""},{k:"",c:"",g:"",t:"",s:""}];
+const L=x=>`<div class="lb">
+<div class="hd"><img src="logo_bt_white.png"><div class="ttl"><b>TRIAL MARINASI</b><span>R&amp;D Blue Turtle • 10 pcs ±1.430 g (1 kg = 7 pcs)</span></div><div class="code">${x.k||"&nbsp;&nbsp;&nbsp;"}</div></div>
+<div class="bd">
+<div class="cara">${x.c?`<b>Cara:</b> ${x.c}<br><b>Per 10 pcs:</b> ${x.g}`:`<b>Cara:</b> ______________________________________________<br><b>Per 10 pcs:</b> ________________________________________`}</div>
+<div class="r"><div class="f"><i>Tgl trial</i><u></u></div><div class="f"><i>PIC</i><u></u></div></div>
+<div class="r"><div class="f"><i>Jam mulai cair</i><u></u></div><div class="f"><i>Jam ayam cair</i><u></u></div></div>
+<div class="tg r"><div class="f"><i>Mulai marinasi</i><u></u></div><div class="f"><i>Selesai</i><u></u></div></div>
+<div class="r"><div class="f"><em>Target waktu:</em> <b>${x.t||"__________"}</b></div></div>
+<div class="r"><div class="f"><i>(a) Berat frozen</i><u></u><em>g</em></div><div class="f"><i>(b) Stlh marinasi</i><u></u><em>g</em></div></div>
+<div class="ck"><b>Simpan:</b><span class="${x.s=='c'?'on':''}">Chiller 1–4°C</span><span class="${x.s=='f'?'on':''}">Freezer ≤ −18°C</span></div>
+</div>
+<div class="ft">Jangan cairkan di suhu ruang • Tengah ayam harus tidak beku • Suhu inti &gt;75°C</div>
+</div>`;
+document.getElementById("g").innerHTML=S.map(L).join("");
+</script></body></html>
