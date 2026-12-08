@@ -2,7 +2,7 @@
 
 ## 1. Menulis SOP yang dipakai crew
 
-SOP dibaca crew yang sedang sibuk, jadi harus bisa dipahami sekilas.
+SOP dibaca crew yang sedang sibuk, jadi harus bisa dipahami sekilas. Untuk membuat dokumen SOP lengkap (alur, format, foto, Google Docs), pakai skill **sop-kuliner** kalau tersedia.
 - **1 halaman per proses** kalau memungkinkan. Pasang di area kerja.
 - **Header**: brand, jenis SOP, judul kapital, versi, tanggal, PIC, approval.
 - **Info cepat** (kolom samping atau kotak):

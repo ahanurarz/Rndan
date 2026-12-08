@@ -7,6 +7,18 @@
 - Karu Kaffe
 - Central kitchen **Rumpro**
 
+## Cara Blue Turtle membuat SOP (alur yang selama ini dijalankan)
+1. **Pemicu**: biasanya menu atau program baru dengan tenggat dekat (misalnya hampers untuk launching besok), perubahan proses (stok whole chicken di jam ramai), atau SOP lama yang perlu diperbarui (penyimpanan Rumpro).
+2. **Pembuat**: R&D (Ahan) menyusun SOP. Angka diambil dari resep dan BOM yang sudah disepakati, lalu SOP dibahas dengan Ops (misalnya OPS Sukma) atau atasan. Kalau ada usulan proses yang tidak aman atau merusak kualitas (contoh: goreng 10 menit lalu disimpan), R&D menjelaskan alasannya dengan pesan singkat ke atasan, terpisah dari SOP.
+3. **Draft pertama** dibuat dari resep/BOM + penjelasan user. Revisi biasanya berulang beberapa kali:
+   - "terlalu banyak tulisan" → dipangkas jadi gambar + angka
+   - "masih bingung" → urutan dan gambar diperjelas
+   - foto diganti dengan foto asli dari user/outlet atau foto yang lebih mirip
+   - angka disesuaikan dengan perubahan resep (misalnya air panas kopi 70 g untuk varian pistachio/butterscotch, sambal sachet dihapus dari isi hampers)
+4. **Setiap perubahan angka di SOP juga dicek ke BOM** (dan sebaliknya), supaya HPP dan isi paket tetap sama.
+5. **Hasil akhir** berupa Google Docs untuk diedit atau dibagikan, dan/atau PDF A4 untuk dicetak dan ditempel di store/Rumpro. Kadang dilanjutkan dengan **slide training** untuk crew (banyak foto, angka besar, sedikit tulisan).
+6. **Training & uji coba**: SOP dipakai untuk briefing crew sebelum launching. Disarankan juga uji coba 1 kali di store sebelum dicetak massal.
+
 ## Gaya yang pernah dipakai (contoh, belum format baku)
 - **Belum ada format SOP yang disetujui sebagai standar.** User ingin SOP yang jelas dari segi isi dan bentuk. Pakai gaya di bawah sebagai titik awal saja, dan tawarkan perbaikan kalau ada bentuk yang lebih jelas.
 - Spec brand yang pernah dipakai:

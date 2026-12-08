@@ -11,7 +11,7 @@ SOP yang bagus adalah SOP yang **dipakai** crew di jam sibuk, bukan yang paling 
 
 ## Alur kerja
 
-1. **Pahami prosesnya dulu.** Kumpulkan:
+1. **Pahami prosesnya dulu**, seperti tim R&D pada umumnya: lihat atau tanyakan cara kerja nyata di lapangan, bukan cara ideal (lihat `references/cara-industri-membuat-sop.md`). Tentukan juga dokumen yang dibutuhkan: SOP lengkap, kartu station, recipe card, checklist, atau gabungan. Kumpulkan:
    - siapa pemakainya (crew store, cook central kitchen, kasir, driver)
    - pemicunya (kapan SOP ini dipakai)
    - resep dan angka (gram, °C, menit, batas simpan)
@@ -69,10 +69,11 @@ SOP yang bagus adalah SOP yang **dipakai** crew di jam sibuk, bukan yang paling 
 | File | Baca saat |
 |---|---|
 | `references/standar-sop-jelas.md` | **Selalu**: apa yang membuat SOP jelas, struktur isi wajib, dan daftar uji sebelum dikirim |
+| `references/cara-industri-membuat-sop.md` | Memahami cara tim R&D dan bisnis kuliner lain membuat SOP: hierarki dokumen (kebijakan, SOP, instruksi kerja, recipe card, form), siapa yang membuat, alur 8 tahap, struktur SOP formal (HACCP/ISO/halal), format yang lazim, dan gaya per jenis bisnis |
 | `references/format-dan-desain.md` | Menulis isi, menyusun spec JSON, memilih dan merapikan foto, cek tampilan, upload ke Google Docs |
 | `references/jenis-sop.md` | Menentukan isi untuk jenis SOP tertentu (produksi, holding, penyimpanan, opening/closing, cleaning, penerimaan, packing, kasir, minyak goreng, dll.) |
 | `references/kontrol-dan-training.md` | Penomoran dan versi SOP, approval, sosialisasi dan training, audit, membuat turunan (poster, checklist, slide training), dan review SOP lama |
-| `references/konteks-blueturtle.md` | User bekerja di grup Blue Turtle (BT, KPU, MHH, Rumpro): gaya, warna, logo, dan SOP yang sudah ada |
+| `references/konteks-blueturtle.md` | User bekerja di grup Blue Turtle (BT, KPU, MHH, Rumpro): cara Blue Turtle membuat SOP, gaya yang pernah dipakai, dan SOP yang sudah ada |
 
 ## Jawaban akhir ke user
 
