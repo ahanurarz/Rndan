@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page{size:A4;margin:8mm}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#111}
+.grid{display:grid;grid-template-columns:95mm 95mm;grid-auto-rows:67mm;gap:3mm 4mm}
+.lb{border:1.2pt dashed #555;padding:2.2mm 3mm;display:flex;flex-direction:column;font-size:7.6pt}
+.hd{display:flex;justify-content:space-between;align-items:center;background:#1F3864;color:#fff;margin:-2.2mm -3mm 1.6mm;padding:1.4mm 3mm}
+.hd b{font-size:9.5pt;letter-spacing:.3pt}.hd span{font-size:7pt}
+.r{display:flex;gap:2mm;margin-bottom:1.15mm;align-items:flex-end}
+.f{flex:1;display:flex;align-items:flex-end;gap:1mm;white-space:nowrap}
+.f i{font-style:normal;font-weight:bold}
+.f u{flex:1;border-bottom:.7pt solid #333;height:3.6mm;text-decoration:none}
+.big u{height:5mm}.big i{font-size:8.6pt}
+.exp{border:1.2pt solid #C00000;padding:.8mm 1.5mm;margin-bottom:1.15mm}
+.exp i{color:#C00000}
+.ck{display:flex;gap:2.4mm;flex-wrap:wrap;margin-bottom:1.15mm}
+.ck span:before{content:"";display:inline-block;width:2.6mm;height:2.6mm;border:.8pt solid #333;margin-right:.8mm;vertical-align:-.4mm}
+.days{display:flex;gap:.9mm;margin-top:auto}
+.days div{flex:1;text-align:center;font-weight:bold;font-size:6.6pt;padding:.7mm 0;border-radius:1mm;border:.6pt solid #888}
+.ft{font-size:6.2pt;color:#444;margin-top:.9mm}
+h2{font-size:10pt;margin:0 0 2mm}
+</style></head><body>
+<div class="grid" id="g"></div>
+<script>
+const days=[["SEN","#2F75B5","#fff"],["SEL","#FFD966","#111"],["RAB","#C00000","#fff"],["KAM","#70AD47","#fff"],["JUM","#ED7D31","#fff"],["SAB","#7030A0","#fff"],["MIN","#A6A6A6","#111"]];
+const d=days.map(x=>`<div style="background:${x[1]};color:${x[2]}">${x[0]}</div>`).join("");
+const L=`<div class="lb">
+<div class="hd"><b>BLUE TURTLE</b><span>LABEL BOX DONATSU • FIFO</span></div>
+<div class="r big"><div class="f"><i>Nama Item / WIP</i><u></u></div></div>
+<div class="r"><div class="f"><i>SKU</i><u></u></div><div class="f"><i>Kode Batch</i><u></u></div></div>
+<div class="r"><div class="f"><i>Tgl Produksi</i><u></u></div><div class="f"><i>Jam</i><u></u></div></div>
+<div class="exp r"><div class="f"><i>PAKAI SEBELUM Tgl</i><u></u></div><div class="f"><i>Jam</i><u></u></div></div>
+<div class="r"><div class="f"><i>Isi</i><u></u><span>gr / pcs / mL</span></div><div class="f"><i>PIC</i><u></u></div></div>
+<div class="ck"><b>Simpan:</b><span>Chiller 1–4°C</span><span>Freezer ≤ −18°C</span><span>Suhu ruang</span></div>
+<div class="r"><div class="f"><i>Mulai thawing</i><u></u></div><div class="f"><i>Dibuka</i><u></u></div></div>
+<div class="r"><div class="f"><i>Tujuan / Outlet</i><u></u></div><div class="f"><i>Kode trial</i><u></u></div></div>
+<div class="days">${d}</div>
+<div class="ft">Coret/lingkari hari produksi. Pakai yang paling lama dulu (FIFO). Lewat jam "pakai sebelum" = buang &amp; catat di waste.</div>
+</div>`;
+document.getElementById("g").innerHTML=L.repeat(8);
+</script></body></html>
