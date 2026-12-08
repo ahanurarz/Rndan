@@ -23,16 +23,16 @@
 </style></head><body><div class="grid" id="g"></div>
 <script>
 const S=[
- {k:"K",c:"Kontrol: cara sekarang (Rumpro). Marinasi kering, lalu rendam susu cair 12 jam.",g:"Bumbu 29 g kering + 6 g di susu • CP 7 g • BP segar 7 g • UHT 265 mL • Cuka 2 g",t:"15–16 jam",s:"c"},
- {k:"M1",c:"Ayam BEKU langsung direndam susu berbumbu dingin. Cair + marinasi sekaligus.",g:"Bumbu 35 g • CP 7 g • BP segar 7 g (halus) • UHT dingin 265 mL • Cuka 2 g",t:"10 jam (incl. cair)",s:"c"},
- {k:"M2",c:"Ayam sudah CAIR, campur susu bubuk + bumbu + cuka. Tanpa air. Aduk 2–3 menit.",g:"Bumbu 35 g • CP 7 g • BP bubuk 2,5 g • Susu bubuk 35 g • Cuka 2 g",t:"3 jam setelah cair",s:"c"},
- {k:"M3",c:"Sama seperti M2 + air dingin. Aduk sampai jadi pasta rata.",g:"Bumbu 35 g • CP 7 g • BP bubuk 2,5 g • Susu bubuk 35 g • Cuka 2 g • Air 33 g",t:"2 jam setelah cair",s:"c"},
- {k:"M4",c:"Simulasi supplier: rendam resep M1 12 jam, kemas, BEKUKAN ≥24 jam. Cairkan di chiller, langsung dusting.",g:"Bumbu 35 g • CP 7 g • BP segar 7 g • UHT 265 mL • Cuka 2 g",t:"12 jam + beku ≥24 jam",s:"f"},
+ {k:"K",c:"Kontrol: cara sekarang (Rumpro). Marinasi kering, lalu rendam susu cair 12 jam.",g:"Bumbu 20 g kering + 5 g di susu • CP 5 g • BP segar 5 g • UHT 185 mL • Cuka 1,5 g",t:"15–16 jam",s:"c"},
+ {k:"M1",c:"Ayam BEKU langsung direndam susu berbumbu dingin. Cair + marinasi sekaligus.",g:"Bumbu 25 g • CP 5 g • BP segar 5 g (halus) • UHT dingin 185 mL • Cuka 1,5 g",t:"10 jam (incl. cair)",s:"c"},
+ {k:"M2",c:"Ayam sudah CAIR, campur susu bubuk + bumbu + cuka. Tanpa air. Aduk 2–3 menit.",g:"Bumbu 25 g • CP 5 g • BP bubuk 1,5 g • Susu bubuk 24 g • Cuka 1,5 g",t:"3 jam setelah cair",s:"c"},
+ {k:"M3",c:"Sama seperti M2 + air dingin. Aduk sampai jadi pasta rata.",g:"Bumbu 25 g • CP 5 g • BP bubuk 1,5 g • Susu bubuk 24 g • Cuka 1,5 g • Air 23 g",t:"2 jam setelah cair",s:"c"},
+ {k:"M4",c:"Simulasi supplier: rendam resep M1 12 jam, kemas, BEKUKAN ≥24 jam. Cairkan di chiller, langsung dusting.",g:"Bumbu 25 g • CP 5 g • BP segar 5 g • UHT 185 mL • Cuka 1,5 g",t:"12 jam + beku ≥24 jam",s:"f"},
  {k:"",c:"",g:"",t:"",s:""},{k:"",c:"",g:"",t:"",s:""},{k:"",c:"",g:"",t:"",s:""}];
 const L=x=>`<div class="lb">
 <div class="hd"><img src="logo_bt_white.png"><div class="ttl"><b>TRIAL MARINASI</b><span>R&amp;D Blue Turtle • 1 kg ayam = 7 pcs</span></div><div class="code">${x.k||"&nbsp;&nbsp;&nbsp;"}</div></div>
 <div class="bd">
-<div class="cara">${x.c?`<b>Cara:</b> ${x.c}<br><b>Per 10 pcs:</b> ${x.g}`:`<b>Cara:</b> ______________________________________________<br><b>Per 10 pcs:</b> ________________________________________`}</div>
+<div class="cara">${x.c?`<b>Cara:</b> ${x.c}<br><b>Per 7 pcs (1 kg):</b> ${x.g}`:`<b>Cara:</b> ______________________________________________<br><b>Per 7 pcs (1 kg):</b> ________________________________________`}</div>
 <div class="r"><div class="f"><i>Tgl trial</i><u></u></div><div class="f"><i>PIC</i><u></u></div></div>
 <div class="r"><div class="f"><i>Jam mulai cair</i><u></u></div><div class="f"><i>Jam ayam cair</i><u></u></div></div>
 <div class="tg r"><div class="f"><i>Mulai marinasi</i><u></u></div><div class="f"><i>Selesai</i><u></u></div></div>
