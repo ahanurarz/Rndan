@@ -1,0 +1,169 @@
+{
+ "judul_dokumen": "SOP Uji",
+ "brand": {
+  "nama": "BLUE TURTLE",
+  "warna": "0A5A99",
+  "logo": "logo.png",
+  "footer": "Foto ilustrasi  •  R&D Blue Turtle  •  v1.0 08-12-2026"
+ },
+ "halaman": [
+  {
+   "layout": "langkah",
+   "kicker": "BLUE TURTLE  /  SOP STORE  •  WHOLE CHICKEN",
+   "judul": "STOK WHOLE CHICKEN DI JAM RAMAI",
+   "kolom": 4,
+   "panel": [
+    {
+     "judul": "KAPAN STOK?",
+     "isi": [
+      [
+       "Mulai goreng",
+       "30 menit sebelum jam ramai"
+      ]
+     ]
+    },
+    {
+     "judul": "BERAPA?",
+     "isi": [
+      [
+       "Maks. di warmer",
+       "2 ekor"
+      ],
+      [
+       "Goreng lagi saat sisa",
+       "1 ekor"
+      ]
+     ]
+    },
+    {
+     "judul": "BAHAN / RESEP",
+     "isi": [
+      [
+       "Ayam marinated 700–800 g",
+       "1 ekor"
+      ],
+      [
+       "Tepung adonan",
+       "150 g"
+      ]
+     ]
+    },
+    {
+     "judul": "PERALATAN",
+     "isi": [
+      "Wajan, penjepit, probe, rak, warmer, timer, label"
+     ]
+    },
+    {
+     "judul": "DILARANG",
+     "merah": true,
+     "isi": [
+      "Goreng 10 menit lalu disimpan."
+     ]
+    }
+   ],
+   "langkah": [
+    {
+     "no": "01",
+     "judul": "PREP",
+     "foto": "foto/01.jpg",
+     "teks": "Thawing chiller 1–4°C, 12–24 jam."
+    },
+    {
+     "no": "02",
+     "judul": "DUSTING",
+     "foto": "foto/02.jpg",
+     "teks": "Balur tepung 150 g merata."
+    },
+    {
+     "no": "03",
+     "judul": "GORENG PENUH",
+     "foto": "foto/03.jpg",
+     "teks": "150°C / 12 menit. Balik menit 3, 6, 9."
+    },
+    {
+     "no": "04",
+     "judul": "CEK SUHU",
+     "foto": "foto/04.jpg",
+     "teks": "4 titik inti >75°C."
+    },
+    {
+     "no": "05",
+     "judul": "TIRISKAN",
+     "foto": "foto/05.jpg",
+     "teks": "5 menit di rak."
+    },
+    {
+     "no": "06",
+     "judul": "WARMER + LABEL",
+     "foto": "foto/06.jpg",
+     "teks": "≥60°C. Tulis jam goreng & batas (+90 menit)."
+    },
+    {
+     "no": "07",
+     "judul": "ADA ORDER",
+     "foto": "foto/07.jpg",
+     "teks": "Refresh api kecil 1 menit."
+    },
+    {
+     "no": "08",
+     "judul": "TIRIS & PACK",
+     "foto": "foto/08.jpg",
+     "teks": "Masuk box, serahkan."
+    }
+   ],
+   "gambar_tambahan": [
+    {
+     "file": "foto/timeline.png",
+     "lebar": 760
+    }
+   ],
+   "catatan": "Lewat 90 menit sejak mulai goreng = tidak dijual, catat waste."
+  },
+  {
+   "layout": "kartu",
+   "kicker": "RUMPRO / CENTRAL KITCHEN  •  SOP PENYIMPANAN",
+   "label": "01",
+   "judul": "CABAI DAN BAWANG",
+   "subjudul": "CHILLER 0–4°C",
+   "item": [
+    {
+     "nama": "Cabai merah",
+     "sub": "Domba, tanjung, keriting",
+     "foto": "foto/cabai.jpg",
+     "teks": "Pilah; simpan kering dalam wadah berventilasi beralas tisu pangan.",
+     "batas": "3 hari"
+    },
+    {
+     "nama": "Bawang merah kupas",
+     "foto": "foto/bawang.jpg",
+     "teks": "Jangan dicuci untuk stok. Wadah bersih, kering, tertutup.",
+     "batas": "2 hari"
+    }
+   ],
+   "wajib": "Cuci sebelum diolah. Jangan simpan dalam keadaan basah."
+  },
+  {
+   "layout": "checklist",
+   "kicker": "BLUE TURTLE  /  SOP STORE  •  OPENING",
+   "judul": "CHECKLIST OPENING DAPUR",
+   "bagian": [
+    {
+     "judul": "A. Suhu & alat",
+     "tugas": [
+      {
+       "tugas": "Cek suhu chiller",
+       "standar": "1–4°C, catat di log"
+      },
+      {
+       "tugas": "Cek freezer",
+       "standar": "≤ -18°C"
+      },
+      "Nyalakan warmer"
+     ]
+    }
+   ],
+   "catatan": "Kalau suhu di luar standar, lapor leader sebelum produksi."
+  }
+ ]
+}
